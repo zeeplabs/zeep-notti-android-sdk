@@ -16,7 +16,7 @@ import androidx.core.app.NotificationManagerCompat
  */
 object Notti {
     /** RN `SAAS_BASE_URL`: the host used when [NottiOptions.baseUrl] is null. */
-    internal const val DEFAULT_BASE_URL = "https://app.zeepnotti.app"
+    internal const val DEFAULT_BASE_URL = "https://app.notti.dev"
 
     /** The `sdk_name` a native host reports (backend enum, `zeep-notti` AD-044). */
     internal const val NATIVE_SDK_NAME = "android"

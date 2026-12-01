@@ -149,7 +149,7 @@ class NottiFacadeTest {
         Notti.initialize(app, "app-fixture", "key-fixture")
 
         awaitUntil { runtime.deviceStore.getDeviceId() == "device-fixture" }
-        assertEquals(listOf("https://app.zeepnotti.app"), clientUrls.toList())
+        assertEquals(listOf("https://app.notti.dev"), clientUrls.toList())
         assertEquals(1, registrations().size)
     }
 
