@@ -2,5 +2,5 @@
 # Read by both example apps (:example and :example-manual-fcm).
 notti.appId=fixture-app-id
 notti.clientKey=fixture-client-key
-# Optional; default https://app.zeepnotti.app
+# Optional; default https://app.notti.dev
 # notti.baseUrl=https://notti.example.invalid

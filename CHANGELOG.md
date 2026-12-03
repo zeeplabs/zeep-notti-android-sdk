@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Changed
+
+- The default host is now `https://app.notti.dev`. `https://app.zeepnotti.app` stays active, so earlier SDK versions keep working. Pass `baseUrl` to target another host.
+
 ## [0.2.0] - 2026-11-04
 
 Wrapper support: lets `react-native-notti` run on this SDK and report its own identity.

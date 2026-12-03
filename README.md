@@ -65,7 +65,7 @@ class MyApplication : Application() {
 }
 ```
 
-The SDK talks to `https://app.zeepnotti.app` unless you pass your own host:
+The SDK talks to `https://app.notti.dev` unless you pass your own host:
 
 ```kotlin
 Notti.initialize(this, "YOUR_APP_ID", "YOUR_CLIENT_KEY", NottiOptions(baseUrl = "https://push.example.invalid"))
