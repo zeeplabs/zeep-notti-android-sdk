@@ -1,7 +1,7 @@
 # State
 
-**Last Updated:** 2026-11-01
-**Current Work:** **0.2.0 released** on Maven Central (2026-11-04): `wrapper-support` (PR #18: `sdk_name`, opt-in `Notti.initializeForWrapper`, AD-022; CI caught a test race in `NottiUserFacadeTest`, fixed in the test), release PR #19, tag `0.2.0`, release run 41892221441, published by Julio in the Central Portal; GitHub Release `0.2.0`. Next: M2 in `zeep-notti-react-native` (feature `android-native-sdk`, RN AD-006): design, tasks, implementation against 0.2.0. Earlier: 0.1.0 released 2026-11-04 (PR #16, run 41833990890, M1 complete); `pre-release-review` (PR #12), `example-and-release` (PR #6), `in-app-messages` (PR #5), `public-api` (PR #4), `push-integration` (PR #3), `core-port` (PR #2), `package-foundation` (PR #1); group id change (PR #15, AD-020).
+**Last Updated:** 2026-12-03
+**Current Work:** **0.3.0 released** (2026-12-03): the default host is now `https://app.notti.dev` (`app.zeepnotti.app` stays active), PR #21, release PR #22, tag `0.3.0`, release run 47189262311, upload approved and Publish pressed by Julio in the Central Portal; GitHub Release `0.3.0`. The RN side (`react-native-notti`) is not released with it. Earlier: **0.2.0 released** on Maven Central (2026-11-04): `wrapper-support` (PR #18: `sdk_name`, opt-in `Notti.initializeForWrapper`, AD-022; CI caught a test race in `NottiUserFacadeTest`, fixed in the test), release PR #19, tag `0.2.0`, release run 41892221441, published by Julio in the Central Portal; GitHub Release `0.2.0`. Next: M2 in `zeep-notti-react-native` (feature `android-native-sdk`, RN AD-006): design, tasks, implementation against 0.2.0. Earlier: 0.1.0 released 2026-11-04 (PR #16, run 41833990890, M1 complete); `pre-release-review` (PR #12), `example-and-release` (PR #6), `in-app-messages` (PR #5), `public-api` (PR #4), `push-integration` (PR #3), `core-port` (PR #2), `package-foundation` (PR #1); group id change (PR #15, AD-020).
 
 ---
 
